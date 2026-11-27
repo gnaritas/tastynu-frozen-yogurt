@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /thanks
+Disallow: /404
+
+Sitemap: https://tastynu-frozen-yogurt-demo.up.railway.app/sitemap.xml

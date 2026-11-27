@@ -1,0 +1,7 @@
+{
+  "name": "tastynu-frozen-yogurt-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tasty Nu Frozen Yogurt — Wilmington OH — opening-week site (template v2)",
+  "engines": { "node": ">=18" }
+}
