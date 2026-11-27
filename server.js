@@ -53,7 +53,7 @@ function serveStatic(req, res, pathname) {
   if (!/\.[a-z0-9]+$/i.test(rel)) rel += ".html";
   let file;
   try { file = readFileSync(join(PUB, rel)); }
-  catch { try { file = readFileSync(join(PUB, "404.html")); } catch { return send(res, 404, "not found", "text/plain"); } }
+  catch { try { file = readFileSync(join(PUB, "404.html")); rel = "/404.html"; } catch { return send(res, 404, "not found", "text/plain"); } }
   const code = rel.endsWith("404.html") && pathname !== "/404" ? 404 : 200;
   send(res, code, file, MIME[extname(rel).toLowerCase()] || "application/octet-stream");
 }
