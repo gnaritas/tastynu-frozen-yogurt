@@ -408,7 +408,7 @@ IC = head(f"Ice Cream &amp; Waffle Cones — {SITE}, {CITY} {STATE}", "/ice-crea
     <p class="kick">Ice cream &amp; the cone maker</p>
     <h1>Six house-made ice creams —<br><em>and the cones come out of here too</em></h1>
     <p class="bandsub">The case carries six ice creams alongside the frozen yogurt, and the waffle cones are baked in the shop.</p>
-    <div class="heract"><a class="btn big" href="{TEL}">Call {PHONE}</a> <a class="btn ghost" href="/menu">Full menu</a></div>
+    <div class="heract"><a class="btn big" href="{TEL}">Call {PHONE}</a> <a class="btn ghost gold" href="/menu">Full menu</a></div>
   </div>
 </section>
 <div class="frostband" aria-hidden="true"></div>
