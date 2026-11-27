@@ -194,7 +194,7 @@ footer.site .btn:hover{background:var(--berry-mid); border-color:var(--berry-mid
 .footnav a, .footlinks a{color:rgba(251,243,226,.85); text-decoration:none; font-size:15.5px}
 .footnav a:hover, .footlinks a:hover{color:var(--caramel); text-decoration:underline}
 .footlinks span{display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--caramel); font-weight:700; margin:18px 0 4px}
-.copyline{font-size:13px; color:rgba(251,243,226,.6); margin-top:30px; border-top:1px solid rgba(251,243,226,.15); padding-top:18px}
+.copyline{font-size:13px; color:rgba(251,243,226,.8); margin-top:30px; border-top:1px solid rgba(251,243,226,.15); padding-top:18px}
 
 /* utility pages */
 .block.center h1{margin:18px 0 12px}
